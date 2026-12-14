@@ -30,7 +30,8 @@ host that loads AU or VST3 plug-ins.
 brew install --cask chaitanya-shahare/tap/yt-grab
 ```
 
-This installs the plug-in, plus `yt-dlp` and `ffmpeg`, which it needs.
+This installs the plug-in, plus `yt-dlp` and `ffmpeg`, which it needs. If Homebrew says the tap is
+untrusted, run `brew trust chaitanya-shahare/tap` and install again.
 
 To update later, including when YouTube downloads start failing:
 
@@ -104,6 +105,7 @@ in Live's own browser, with preview.
 | `This video is unavailable` | The video is private, age-restricted, region-locked or deleted. |
 | Plug-in doesn't appear in Live | See [Set up Ableton Live](#set-up-ableton-live-one-time). Then quit and reopen Live. |
 | Live says the plug-in failed to load | Run the `xattr` command from [Manual install](#manual-install), then rescan. |
+| macOS says "YT Grab" can't be opened | **System Settings → Privacy & Security**, scroll down, click **Open Anyway**, then rescan. This happens because the plug-in isn't notarized by Apple. |
 
 ---
 
